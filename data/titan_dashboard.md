@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 349 days, 18:01:28
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 350 days, 1:51:53
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,11 +14,11 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 39.9% | `█████░░░░░░░░░░` |
-| **RAM** | `36.4/512 GB` | 7.1% | `█░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 44.9% | `██████░░░░░░░░░` |
+| **RAM** | `37.4/512 GB` | 7.3% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
-- [5대 은행장 인선 본격화… KB국민 30일·신한 12월 3일쯤 최종 후보 발표 - 조선일보](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTmZZdFEwNGozbVE5SU9pcm8wMHZSTEt5Y2YtQnJQcUE4SGtXWUg0dnNUNnZOUTFVUnF6VkJ0LXJKQ2NCLUcyazIzeVhvbUE5RzRzSFNTbUR0c2Q2RGtMS1dMSEV4TmNhamJrVXd5WTlaTTE1M2Q4djFjVTcxenNxb3ZRemRUTXM3S1Rn?oc=5)
+- [진옥동 신한금융 회장, ’사회연대경제 발전’ 대통령 표창 - 연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11M2MtOEFwWjhNSng5Q0J0ZE9FcHAtZ1hqcXpMdGYzLXNMUTRxN21jNGNwRFFpMjc2ZHNsRlFkRWQyOGZSVUd4cG9qUkZBbndKQ3pDYjRNYWFsT0RnUEg5X1VIa1VuV2c?oc=5)
 - [앤트로픽 공모가마저 깨졌는데…줄줄이 베팅 나선 이유 [이수의 ETF줌인] - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KaDBnbk91V1FqaUhpaHJaeUFFeElkUDhLRzl0djVRMVVoWmFnVEZTZmhMRHFHYmhCR2tjLVRTcE5QaXlLRVZrd0d2MlRfVXl0VGpPNHB2X0N1Zw?oc=5)
 
 ---
