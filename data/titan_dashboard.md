@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 349 days, 12:56:44
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 349 days, 18:01:28
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,12 +14,12 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 54.5% | `████████░░░░░░░` |
-| **RAM** | `34.8/512 GB` | 6.8% | `█░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 39.9% | `█████░░░░░░░░░░` |
+| **RAM** | `36.4/512 GB` | 7.1% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
-- [박종복 은행연합회장 내정자, 신한금융 사외이사 중도 사임 - 연합인포맥스](https://news.google.com/rss/articles/CBMicEFVX3lxTE5DcVJ0dWJNUkxrcERkQ2dnZjd2T2loZzk2SE9HZHVNZENqZF9laU9tZGJXX05BUVl6MS1nclJqMF9mSjBMalhCU1RMd3puY2RrUzliMVY3NnVwNk1fYXFHREF0QWNhRHdKeGxucFN1Z08?oc=5)
-- ['한한령 풀리면 날아갈 줄 알았는데'…일주일 만에 '날벼락' [종목+] - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uV1lEZ2ZxbjFES2hLSm1xb0RQbUlQZzZfTFgwVjRZa19aX0RXeDdkMGxwT19QYVRrQXQ0QnRfY1JVb0owSVJIUlhTOUdMektQVHdNSzNSeTdFZw?oc=5)
+- [5대 은행장 인선 본격화… KB국민 30일·신한 12월 3일쯤 최종 후보 발표 - 조선일보](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTmZZdFEwNGozbVE5SU9pcm8wMHZSTEt5Y2YtQnJQcUE4SGtXWUg0dnNUNnZOUTFVUnF6VkJ0LXJKQ2NCLUcyazIzeVhvbUE5RzRzSFNTbUR0c2Q2RGtMS1dMSEV4TmNhamJrVXd5WTlaTTE1M2Q4djFjVTcxenNxb3ZRemRUTXM3S1Rn?oc=5)
+- [앤트로픽 공모가마저 깨졌는데…줄줄이 베팅 나선 이유 [이수의 ETF줌인] - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KaDBnbk91V1FqaUhpaHJaeUFFeElkUDhLRzl0djVRMVVoWmFnVEZTZmhMRHFHYmhCR2tjLVRTcE5QaXlLRVZrd0d2MlRfVXl0VGpPNHB2X0N1Zw?oc=5)
 
 ---
 *Titan-Infra v35.0 Automated Dashboard*
