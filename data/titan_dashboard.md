@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 350 days, 16:50:20
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 351 days, 1:28:44
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,12 +14,12 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 46.7% | `███████░░░░░░░░` |
-| **RAM** | `33.8/512 GB` | 6.6% | `░░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 41.6% | `██████░░░░░░░░░` |
+| **RAM** | `36.9/512 GB` | 7.2% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
 - [롯데손보 정상화 칼 빼든 신한금융…내달 희망퇴직·중장기 인력 30% 감축 전망 - 인베스트조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxPazd4M0Y2dXZrUTR3RWNoYl9tQVBCZlMyN3I0VUpkdVNXMjhaMFNXa2RZaTJPX1A4R29UZXlMUFVrbEVIYjR6UWhfSmNqQ3ZEajRuOVgwQzZOWldyRzRzMDhITWI3cWxvRWY3ek5XOGh4ZE1qNmF2QWkzM2sxaXhpYTdZQQ?oc=5)
-- ["AI 순환금융 속 '숨은 부채' 경계…韓 중소형주는 저평가" - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UcHl6N015ZUYtRU5MZGs2Nmg1bkYtNHJrYWhXdzdpVlJxd1NoMGRhdUlpcVpWeElvTTdORS05SUJTTnRiR2hoejBHS0twalJPVmNqczk0VldGQQ?oc=5)
+- [[단독] GS그룹 강원 동해시에 조성 중인 AI데이터센터에 임차인으로 클로드 개발사 앤트로픽 협상중 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zSjJLQU45Y0JTWDdid0tIS2tJOGl6RmgwdEZoVTE3aWxGblR0Mk5EOXJwcVNNVE9jcWVGVHJlSXZEbmtRZVhCMENpci14ZjVKelZMQ0pCOHYtQQ?oc=5)
 
 ---
 *Titan-Infra v35.0 Automated Dashboard*
