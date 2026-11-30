@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 350 days, 10:39:37
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 350 days, 16:50:20
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,12 +14,12 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 37.9% | `█████░░░░░░░░░░` |
-| **RAM** | `35.8/512 GB` | 7.0% | `█░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 46.7% | `███████░░░░░░░░` |
+| **RAM** | `33.8/512 GB` | 6.6% | `░░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
-- [진옥동 신한금융 회장, ’사회연대경제 발전’ 대통령 표창 - 연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11M2MtOEFwWjhNSng5Q0J0ZE9FcHAtZ1hqcXpMdGYzLXNMUTRxN21jNGNwRFFpMjc2ZHNsRlFkRWQyOGZSVUd4cG9qUkZBbndKQ3pDYjRNYWFsT0RnUEg5X1VIa1VuV2c?oc=5)
-- ["한국은 공짜라면서요?"…외국인 많이 보이더니 이유 있었다 [프라이스&] - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzRlZpS0ZnMUtTdkhJNS1fT2M2RU9rT0w0Sm1rYXl2U3BGRGdCS1ZLeDdwejRrWjczYUZ6b3g5R1R2b2M5T09EUUFwRVZzWURFTmpDYUh6R2hBdw?oc=5)
+- [롯데손보 정상화 칼 빼든 신한금융…내달 희망퇴직·중장기 인력 30% 감축 전망 - 인베스트조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxPazd4M0Y2dXZrUTR3RWNoYl9tQVBCZlMyN3I0VUpkdVNXMjhaMFNXa2RZaTJPX1A4R29UZXlMUFVrbEVIYjR6UWhfSmNqQ3ZEajRuOVgwQzZOWldyRzRzMDhITWI3cWxvRWY3ek5XOGh4ZE1qNmF2QWkzM2sxaXhpYTdZQQ?oc=5)
+- ["AI 순환금융 속 '숨은 부채' 경계…韓 중소형주는 저평가" - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UcHl6N015ZUYtRU5MZGs2Nmg1bkYtNHJrYWhXdzdpVlJxd1NoMGRhdUlpcVpWeElvTTdORS05SUJTTnRiR2hoejBHS0twalJPVmNqczk0VldGQQ?oc=5)
 
 ---
 *Titan-Infra v35.0 Automated Dashboard*
