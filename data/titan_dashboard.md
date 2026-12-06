@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 357 days, 3:20:55
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 357 days, 11:42:15
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,8 +14,8 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 43.8% | `██████░░░░░░░░░` |
-| **RAM** | `34.3/512 GB` | 6.7% | `█░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 50.0% | `███████░░░░░░░░` |
+| **RAM** | `36.9/512 GB` | 7.2% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
 - [신한금융 '부장 노하우' 담은 AI에이전트 개발 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE10bGZYYUpHTG1WbVAxNUhIRk5XU0dWZFppTmwwbVEyMkxfNFM0d0VvelNDVWJRaHBFX2VteExPUkJkU2U4eXZLXzVPLUNqR1JPVUtUSFlJZThidw?oc=5)
