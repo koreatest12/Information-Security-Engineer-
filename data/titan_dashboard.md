@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 356 days, 13:55:42
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 356 days, 19:08:23
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,12 +14,12 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 42.2% | `██████░░░░░░░░░` |
-| **RAM** | `35.8/512 GB` | 7.0% | `█░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 41.2% | `██████░░░░░░░░░` |
+| **RAM** | `37.4/512 GB` | 7.3% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
-- [신한은행장 후보 발표 D-Day···KB ‘72년생’ 발탁에 '70년생 부행장' 주목 [진옥동 2기 신한금융 인사] - 한국금융신문](https://news.google.com/rss/articles/CBMifEFVX3lxTE1rNklsekZFTm9HTUVpb1ZLcjlJRmxVMWtZQ2gwZjNETzl4blJKd2JKakNHWnJtRmFib0dKclE2MFlDMG1Db3hrTEd1Z3FEUzZTU3VLU1hLbnRUeUpBZ2Q3RGJfc21tNUhLVlJOVWxXb2Vpak9ZcDZvbVJiM0E?oc=5)
-- [한 달 만에 57만명 몰린 '앱' 뭐길래…네이버·쿠팡 '날벼락' - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6RjhGczg3UmJ4bTlqc2tLdGJHR3hwekMtN3cyUEo0eC1LdGRCSUtIRHBsWmRNMXBmM3VDeTBEVGpfVzFPT1ZSQ0lhWnh5dlZLRWhSMm9IdmV5QQ?oc=5)
+- [“부장님 노하우를 AI에“…신한금융, ’AI 부장’ 키운다 - 연합뉴스TV](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mZm0teDNPdnJBRlY5RmNTT0ZuWk1rUDAxVFBVUlJ4WE8teTdoVDRFZlE3cWdHRGpsb0tCT0psWE5wR1hZeGtZWjdDN1ZHNC1CUmU5NXFNdFN2Q2pZUlJTX1VPeHRQUHM?oc=5)
+- [[속보] 외국인 1.3조 던졌다…코스피 5% 급락 '검은 금요일' - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GMnZMNkZfNjRuQUJ1UTAwSkRwbGNhN1FOeEF3c1N2aXowTWRSa01rcGZrU1phRUV4TmltbXFDdnVSNnkzMmJNc1Rvd1RodkRwSlVUNVlwSlNCdw?oc=5)
 
 ---
 *Titan-Infra v35.0 Automated Dashboard*
