@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 357 days, 17:38:18
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 358 days, 2:18:47
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,12 +14,12 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 45.6% | `██████░░░░░░░░░` |
-| **RAM** | `36.9/512 GB` | 7.2% | `█░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 42.1% | `██████░░░░░░░░░` |
+| **RAM** | `37.9/512 GB` | 7.4% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
-- [신한금융, ‘2026 신한 퓨처스랩 데모데이’ 개최 - 매일일보](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LcnVoMHRiSHNVZlFXUlNteU91SW0taUdUb2pqNXVrUnNmMXlKUWY3WkdGekl4ejVBMTNtUDZ4cnpGb0hoZi1sYzBGcFExR05HYXEzdnlDLUd4Rk1UWlN0Y1l0Rlo?oc=5)
-- [개미들 '비명' 터졌는데…'코스피 또 고비 온다' 서늘한 경고 [주간전망] - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QMVZKMG5iZjRpT21ZWnV1enZJX21YZVZmdVNwMjBMVjljOU1udXdOQ0o3cmRlcTJQNlJmN0tmT1pYU1hDbzdUd3ZqbDl4T2tDaDlwdjFvV2IxQQ?oc=5)
+- [신한금융 '퓨처스랩 데모데이'…청년·AI 창업 지원 확대 - 연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaOTl2MGJSRDRnOHFVRFFrRWdNNTE4bWxmdlJmQ2NzNm9DWnh1RG1QYTJiTFJSY2o0eDdmVURpT1VGYXgtSXZxUDdYUVJUZjZnNFlZYW1CWjhMeVXSAWBBVV95cUxPMVAwQVp4bTJSOFg4YUx2UWVkYUdtRlZDX2RTYXphM3BERXpMaXJiVXEyVHpIRzdvT1ZheU4xQWk2d1cteTJHRHkyNklUcGkyRUg0X1l3OUF0RXpYNlcyOHY?oc=5)
+- [[속보] 외국인 1.3조 던졌다…코스피 5% 급락 '검은 금요일' - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GMnZMNkZfNjRuQUJ1UTAwSkRwbGNhN1FOeEF3c1N2aXowTWRSa01rcGZrU1phRUV4TmltbXFDdnVSNnkzMmJNc1Rvd1RodkRwSlVUNVlwSlNCdw?oc=5)
 
 ---
 *Titan-Infra v35.0 Automated Dashboard*
