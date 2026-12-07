@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 358 days, 2:18:47
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 358 days, 16:12:05
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,12 +14,12 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 42.1% | `██████░░░░░░░░░` |
-| **RAM** | `37.9/512 GB` | 7.4% | `█░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 43.7% | `██████░░░░░░░░░` |
+| **RAM** | `37.4/512 GB` | 7.3% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
-- [신한금융 '퓨처스랩 데모데이'…청년·AI 창업 지원 확대 - 연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaOTl2MGJSRDRnOHFVRFFrRWdNNTE4bWxmdlJmQ2NzNm9DWnh1RG1QYTJiTFJSY2o0eDdmVURpT1VGYXgtSXZxUDdYUVJUZjZnNFlZYW1CWjhMeVXSAWBBVV95cUxPMVAwQVp4bTJSOFg4YUx2UWVkYUdtRlZDX2RTYXphM3BERXpMaXJiVXEyVHpIRzdvT1ZheU4xQWk2d1cteTJHRHkyNklUcGkyRUg0X1l3OUF0RXpYNlcyOHY?oc=5)
-- [[속보] 외국인 1.3조 던졌다…코스피 5% 급락 '검은 금요일' - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GMnZMNkZfNjRuQUJ1UTAwSkRwbGNhN1FOeEF3c1N2aXowTWRSa01rcGZrU1phRUV4TmltbXFDdnVSNnkzMmJNc1Rvd1RodkRwSlVUNVlwSlNCdw?oc=5)
+- [기업금융 몸집 키운 신한캐피탈·저축은행 … 새 수장 과제는 수익성 - 뉴데일리 경제](https://news.google.com/rss/articles/CBMie0FVX3lxTE9COWZ5TjBscXc1ajZjV2JuN0JNSk5BTy02d2dJdjlxcUZWaEp1YmRUamZyYW85eElfdkpVRjQ5aXpoeUZqNHFnMlBjQ29HaDMyTk9TZkJSbVQ1eTc2bDFSVUo4RjJRYWxFNEt6WGxVdW9halFISjBlbFV5c9IBgAFBVV95cUxOSnNRV2VpQjhZSUdfTkhUNWwtSkJRMlpFV2lmVExhcWhPSG5hRDEzSDRZd0F3Tk1ZZFlNemJTMDBrdTMxaDlSd19iRU5QY2t3dFdfSWtSS3ZxYjhTazR0WkVldmd3S21jVlp0X0lhdHVQUjJXUEdQY3FadjF0UVF3Sw?oc=5)
+- [나스닥 23시간 개장 첫날…엔비디아 낙폭 확 줄었다 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hallTbmZqd1o1RVYtZkhVM2ZvYTljWDd6WW0xVjZ6SU1wNzB2S3hLdnlGTkhES2FhR09sQ24wSThxYWJPNGN0RExHVEN0UmdYTm1hSkYtclVZUQ?oc=5)
 
 ---
 *Titan-Infra v35.0 Automated Dashboard*
