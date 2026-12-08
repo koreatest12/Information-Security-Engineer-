@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 358 days, 16:12:05
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 359 days, 1:10:12
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,12 +14,12 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 43.7% | `██████░░░░░░░░░` |
-| **RAM** | `37.4/512 GB` | 7.3% | `█░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 43.0% | `██████░░░░░░░░░` |
+| **RAM** | `36.9/512 GB` | 7.2% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
-- [기업금융 몸집 키운 신한캐피탈·저축은행 … 새 수장 과제는 수익성 - 뉴데일리 경제](https://news.google.com/rss/articles/CBMie0FVX3lxTE9COWZ5TjBscXc1ajZjV2JuN0JNSk5BTy02d2dJdjlxcUZWaEp1YmRUamZyYW85eElfdkpVRjQ5aXpoeUZqNHFnMlBjQ29HaDMyTk9TZkJSbVQ1eTc2bDFSVUo4RjJRYWxFNEt6WGxVdW9halFISjBlbFV5c9IBgAFBVV95cUxOSnNRV2VpQjhZSUdfTkhUNWwtSkJRMlpFV2lmVExhcWhPSG5hRDEzSDRZd0F3Tk1ZZFlNemJTMDBrdTMxaDlSd19iRU5QY2t3dFdfSWtSS3ZxYjhTazR0WkVldmd3S21jVlp0X0lhdHVQUjJXUEdQY3FadjF0UVF3Sw?oc=5)
-- [나스닥 23시간 개장 첫날…엔비디아 낙폭 확 줄었다 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hallTbmZqd1o1RVYtZkhVM2ZvYTljWDd6WW0xVjZ6SU1wNzB2S3hLdnlGTkhES2FhR09sQ24wSThxYWJPNGN0RExHVEN0UmdYTm1hSkYtclVZUQ?oc=5)
+- [신한금융 탄소감축 독려 제도 '그린인덱스' 고도화, 신한카드 교통 데이터 연계 - 비즈니스포스트](https://news.google.com/rss/articles/CBMic0FVX3lxTE9CZUpSZW9udUpYOTZLaXYwZ1J5aW01cjBjaUdqcmg0Rmx0dDdGSUFkM3JzZzk3Yl9qakFRQU1Qbmp0RWJFS2Vhb09RdURNR2VvMFZZWmNmMWhfMHpaYXFmQ0g2S01FNng2S2tUeml4Z2lpZ00?oc=5)
+- [급등, 급등, 또 급등…외국인 꽂힌 '소보로' 뭐길래 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTRjhvc250YlRpeU1HRGxxbXBabW5zdFhPR2NfOXc4bHNfcnVNLXl1Vmt3ZGJEYVZMX05OcmtNaGEyMUJoRDEtV185ZmFENVlhTGFIUW9nZUI2Zw?oc=5)
 
 ---
 *Titan-Infra v35.0 Automated Dashboard*
