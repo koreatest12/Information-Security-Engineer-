@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 359 days, 21:35:53
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 360 days, 11:29:05
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,12 +14,12 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 41.9% | `██████░░░░░░░░░` |
-| **RAM** | `33.3/512 GB` | 6.5% | `░░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 45.9% | `██████░░░░░░░░░` |
+| **RAM** | `32.8/512 GB` | 6.4% | `░░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
 - [100억짜리 기업이 2.8조 됐다…신한금융의 생산적금융 결실 - 매일경제](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5aV3hMdGdvcXJPYzJYRDVUZmlYX1I2MlJYTDVBTWlTTlpDVG9DdWtCekMtWWdIUVhBaVVQTkdraFRKWGYxVjVucmxNckxNSVNHbUFHMA?oc=5)
-- [급등, 급등, 또 급등…외국인 꽂힌 '소보로' 뭐길래 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTRjhvc250YlRpeU1HRGxxbXBabW5zdFhPR2NfOXc4bHNfcnVNLXl1Vmt3ZGJEYVZMX05OcmtNaGEyMUJoRDEtV185ZmFENVlhTGFIUW9nZUI2Zw?oc=5)
+- ['미국 반도체주보다 낫다'…월가가 찍은 한국 기업 정체 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtZlJCcWZ0UVZEYXRtU3BQcEhtdkNpYlkwWVZtWEs4SHA4VnJESzZoS2xXMHB2SFJQcDlMSGlDUEwxdExvMDl6QjNJVFkxNnZjRm10MjB0VUE0dw?oc=5)
 
 ---
 *Titan-Infra v35.0 Automated Dashboard*
