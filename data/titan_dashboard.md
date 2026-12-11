@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 361 days, 0:43:08
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 361 days, 18:02:40
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,12 +14,12 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 46.5% | `██████░░░░░░░░░` |
+| **CPU** | `128 vCores` | 46.8% | `███████░░░░░░░░` |
 | **RAM** | `35.3/512 GB` | 6.9% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
-- [3206억 손실 낸 신한자산신탁…'리츠 전문가' 임현우 새 수장으로 - 땅집고](https://news.google.com/rss/articles/CBMif0FVX3lxTFBUWWV5NXpvUk84SXBtalJKcXgyVEZnT1VvbkJNOVhyNzlEN2F3MHVHSG5DYVZoYUxaeXhES1hxeGg0WWIzNkg3TTNoN0M1NVRDZ3JtMUNlbzhHS3ZtNHI3N0NTV2MtODd4QmZrYnZTMjBtR2hMb2xncmdzeXZWWWPSAXNBVV95cUxQcW9RTU9va1lSVGJmUm9wX04xaC1xbnFuT3dBR09VQXhZMnhxZFNrd3NZaGRsdzNYOUlraWhleUY3c2k0QWJMNzNxN2J5aUkzUlZ3MEZ6THF3OVdTOXNmMksyS1lMX1ZIMlBiX1UtR0tvUHBB?oc=5)
-- ["우리 기술 필요 없다고?"…장중 30% 가까이 폭락한 바이오주 [종목+] - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBERXFWb3Ffd1RqUVN5NTBWZVN4ck1PN3hFUDQ4YktidFNweG9pNVRWSEFnVXBtRWJ3dm10cnJyU0JnaHV1a0RRb04tVEdUVC15QjZkUWJqalVvdw?oc=5)
+- [롯데손보 이어 신한EZ도 '몸집 줄이기'…신한금융, 손보 통합 속도전 - Daum](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVSUxpTHp6VDE1cWt2Sktoa0d2UEtUY0xvclRsU0t3S1VwOUh0QndEbWZ1UVJSYUs4NXhSREdFZm5Wc2JJUkE?oc=5)
+- [트럼프, 금리 올린 Fed에 격분…"美 경제 죽이려 한다" - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE03LUxaMWlSa1BGc18wNnZnZTZTVFdpM0ppMnJ4ZDRMcVA2MzBJRG5mRENWQmpxeFNxNGFBcC1CVUJ1eGJrbzFMLU1ZdW4wU3NidTFQRFZmbmQzQQ?oc=5)
 
 ---
 *Titan-Infra v35.0 Automated Dashboard*
