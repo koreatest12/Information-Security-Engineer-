@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 362 days, 9:33:47
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 363 days, 1:10:48
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,12 +14,12 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 47.6% | `███████░░░░░░░░` |
-| **RAM** | `34.3/512 GB` | 6.7% | `█░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 53.0% | `███████░░░░░░░░` |
+| **RAM** | `36.9/512 GB` | 7.2% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
-- [롯데손보, 신한금융 편입 앞두고 희망퇴직… 기본급 최대 40개월치 지급 - Chosunbiz](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ09NcmxBR200eXNBYXB3TVQycWRpTjJZSlFRNlAzZ2w1TjFEY2pyMjJEVUVLUC1xVjZNM1pGeko5WlFIMVNvcGxZVTRMRlI4enI3aFhES1ZUZnNVM00yVUhaNjNmUTVTY0tmTWpncVBOeHp0eUU0aWdzdkY4clh1N9IBlAFBVV95cUxOdWYySXA3YkdPX0JHTzF3REYyRzlqdEJ4cFBZRVc5Q1Zja1h6Wjc0RmMxREFvX2xTaTJ3aVUtUVNrWHhrUmR3UTM0cGRwMDR0NENySmlLY091WDItZUFLMnF6SWpNSXVFQ0s2Rm83N2JmV1VhMkJYbllFV0E2YVdpXzhNQjBGMmlySURHRVkwTFlvckdf?oc=5)
-- ["연세대 나왔는데 월급 220만원"…SKY마저 무너졌다 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zS3IyNU1hbjREWlg3TmxpR2xIWXJtaDFlQnFtVDhOM2FnWHl0dkgzTjlydUFNazl1TktCXzVvR01aT09ZQTFJWHVLS0hmUUltYmVJcjRaWXVxUQ?oc=5)
+- [롯데손보 이어 신한EZ도 '몸집 줄이기'…신한금융, 손보 통합 속도전 - 블로터](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kVzFXeC02ZkhrQ2FIU09PdDNsZVh1RHByTVNxOUQ0bmxXZTY3c3pKaFZVYVNDWUV1S3ZkSjB6ZFhGeFNyY1ZzVGZUS1NvQUtZb1I1aDl6ODRCUHF2MDBWdTc4MEduWEV20gFsQVVfeXFMTzNCSXlvT1VKZkpBc3haSmpMWUlVbnRMejlqdE9Db1RRTzIyM0tOUXNqM3l4Y19Oc1JOSE8tNVctTU1WMWplaF9Fd3FCODRpWXVPS3JQcnZCTXRhcXhidk5vNzRLajYxbXpwZ0Ix?oc=5)
+- [[단독] 카카오 자율주행 트럭, 내년 제주서 달린다 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSZFVRcndIa1ZCNmwzeWZKZGNHdHdpS2ZwMTRzQy1MQVN0UnhDSm11c0tXT2F0Y192NEY5bnJEWTNIaXZLNWwxUE5ia25wZGNjakRtcUE5M0twdw?oc=5)
 
 ---
 *Titan-Infra v35.0 Automated Dashboard*
