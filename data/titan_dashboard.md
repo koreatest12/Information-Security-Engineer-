@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 363 days, 16:59:39
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 364 days, 6:14:57
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,12 +14,12 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 46.6% | `██████░░░░░░░░░` |
-| **RAM** | `34.8/512 GB` | 6.8% | `█░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 52.7% | `███████░░░░░░░░` |
+| **RAM** | `36.4/512 GB` | 7.1% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
-- ['자본시장 전문가' 김정남 차기 신한은행장, 코로나 기업금융 최전선에 있었다 - 머니투데이](https://news.google.com/rss/articles/CBMia0FVX3lxTE1RZTloREpRSE9LUTFqSVBEY1ZfM0JjUVZfMTBKQ2FfYXlhNUFpcUZuczFxM1didExxdXhxN245RER2Q3ZvdUpITTlJdkhtN3JwNFVDNmZkODFyRS1qcUVIeHp0LXdrZ1VsWmFV0gFwQVVfeXFMTVduM1ExbFMweHozNm9IRThBZGhpbFFud2JfYUp0R2JIX296YldTWng1MnozQzl3NXYtRFk3SmswbW1MMjZqUVF3bGw1aGxPN051RGJOVEpibEtSazMzb0VrRXlPdUxDZlhybERrWHJMNw?oc=5)
-- [[단독] 카카오 자율주행 트럭, 내년 제주서 달린다 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSZFVRcndIa1ZCNmwzeWZKZGNHdHdpS2ZwMTRzQy1MQVN0UnhDSm11c0tXT2F0Y192NEY5bnJEWTNIaXZLNWwxUE5ia25wZGNjakRtcUE5M0twdw?oc=5)
+- [신한은행, 기업여신 공급 3조 늘 때 생산적금융 5조 늘렸다 - 블로터](https://news.google.com/rss/articles/CBMiaEFVX3lxTE14Tk4taG1Ma1hZamNhOE1ZV3BpTVA3S21mOXBKSUNQdUs1NHUzN3FxQU9sRGUxcTA1T2x4aThTR0NpTU1VWDVfMXhJdFRIcEN5YzhOd0FoS0d3QXJ5eTlxSFpVdk1UT05G0gFsQVVfeXFMTS1Sc2lDUGE4TVBMcjZ0UmpXTzlRUnNxaTZFSmRHSnpOdjdJblk5MlRBYnAxWnJoQkJiN3BnUlZRRlV4MDV2Rmk0Y3ZUaTgxeTdqOGJ0UV9qNkNiMXBHLXRiWTdwWmhMcE9DaVRv?oc=5)
+- [[단독] "수조원 투자 놓칠 판"…MS, 한국 대신 일본행 검토 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE10eEdOMHRJY3FaSktFNUpRenE2OURFaXcwMGxFNUg0Zmw3VnFiMmFhRGVXS2R2UTdibHZfUU5TM1VwVkw3ajA1ZEU4TXdlVmFFU1B0M3NOX1F0dw?oc=5)
 
 ---
 *Titan-Infra v35.0 Automated Dashboard*
