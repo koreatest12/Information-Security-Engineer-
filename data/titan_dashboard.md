@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 363 days, 1:10:48
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 363 days, 16:59:39
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,11 +14,11 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 53.0% | `███████░░░░░░░░` |
-| **RAM** | `36.9/512 GB` | 7.2% | `█░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 46.6% | `██████░░░░░░░░░` |
+| **RAM** | `34.8/512 GB` | 6.8% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
-- [롯데손보 이어 신한EZ도 '몸집 줄이기'…신한금융, 손보 통합 속도전 - 블로터](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kVzFXeC02ZkhrQ2FIU09PdDNsZVh1RHByTVNxOUQ0bmxXZTY3c3pKaFZVYVNDWUV1S3ZkSjB6ZFhGeFNyY1ZzVGZUS1NvQUtZb1I1aDl6ODRCUHF2MDBWdTc4MEduWEV20gFsQVVfeXFMTzNCSXlvT1VKZkpBc3haSmpMWUlVbnRMejlqdE9Db1RRTzIyM0tOUXNqM3l4Y19Oc1JOSE8tNVctTU1WMWplaF9Fd3FCODRpWXVPS3JQcnZCTXRhcXhidk5vNzRLajYxbXpwZ0Ix?oc=5)
+- ['자본시장 전문가' 김정남 차기 신한은행장, 코로나 기업금융 최전선에 있었다 - 머니투데이](https://news.google.com/rss/articles/CBMia0FVX3lxTE1RZTloREpRSE9LUTFqSVBEY1ZfM0JjUVZfMTBKQ2FfYXlhNUFpcUZuczFxM1didExxdXhxN245RER2Q3ZvdUpITTlJdkhtN3JwNFVDNmZkODFyRS1qcUVIeHp0LXdrZ1VsWmFV0gFwQVVfeXFMTVduM1ExbFMweHozNm9IRThBZGhpbFFud2JfYUp0R2JIX296YldTWng1MnozQzl3NXYtRFk3SmswbW1MMjZqUVF3bGw1aGxPN051RGJOVEpibEtSazMzb0VrRXlPdUxDZlhybERrWHJMNw?oc=5)
 - [[단독] 카카오 자율주행 트럭, 내년 제주서 달린다 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSZFVRcndIa1ZCNmwzeWZKZGNHdHdpS2ZwMTRzQy1MQVN0UnhDSm11c0tXT2F0Y192NEY5bnJEWTNIaXZLNWwxUE5ia25wZGNjakRtcUE5M0twdw?oc=5)
 
 ---
