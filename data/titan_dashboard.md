@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 364 days, 6:14:57
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 364 days, 21:04:01
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,8 +14,8 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 52.7% | `███████░░░░░░░░` |
-| **RAM** | `36.4/512 GB` | 7.1% | `█░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 46.8% | `███████░░░░░░░░` |
+| **RAM** | `34.8/512 GB` | 6.8% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
 - [신한은행, 기업여신 공급 3조 늘 때 생산적금융 5조 늘렸다 - 블로터](https://news.google.com/rss/articles/CBMiaEFVX3lxTE14Tk4taG1Ma1hZamNhOE1ZV3BpTVA3S21mOXBKSUNQdUs1NHUzN3FxQU9sRGUxcTA1T2x4aThTR0NpTU1VWDVfMXhJdFRIcEN5YzhOd0FoS0d3QXJ5eTlxSFpVdk1UT05G0gFsQVVfeXFMTS1Sc2lDUGE4TVBMcjZ0UmpXTzlRUnNxaTZFSmRHSnpOdjdJblk5MlRBYnAxWnJoQkJiN3BnUlZRRlV4MDV2Rmk0Y3ZUaTgxeTdqOGJ0UV9qNkNiMXBHLXRiWTdwWmhMcE9DaVRv?oc=5)
