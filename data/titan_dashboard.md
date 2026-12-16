@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 366 days, 8:07:21
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 366 days, 23:51:30
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,12 +14,12 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 48.6% | `███████░░░░░░░░` |
-| **RAM** | `33.3/512 GB` | 6.5% | `░░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 48.1% | `███████░░░░░░░░` |
+| **RAM** | `35.3/512 GB` | 6.9% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
 - [신한은행, 기업여신 공급 3조 늘 때 생산적금융 5조 늘렸다 - 블로터](https://news.google.com/rss/articles/CBMiaEFVX3lxTE14Tk4taG1Ma1hZamNhOE1ZV3BpTVA3S21mOXBKSUNQdUs1NHUzN3FxQU9sRGUxcTA1T2x4aThTR0NpTU1VWDVfMXhJdFRIcEN5YzhOd0FoS0d3QXJ5eTlxSFpVdk1UT05G0gFsQVVfeXFMTS1Sc2lDUGE4TVBMcjZ0UmpXTzlRUnNxaTZFSmRHSnpOdjdJblk5MlRBYnAxWnJoQkJiN3BnUlZRRlV4MDV2Rmk0Y3ZUaTgxeTdqOGJ0UV9qNkNiMXBHLXRiWTdwWmhMcE9DaVRv?oc=5)
-- [한경 글로벌마켓 - 한국경제TV](https://news.google.com/rss/articles/CBMiowFBVV95cUxOVU1pUnNlQk5PTjNvZ1RDNVMtbTA0WTJTdkRNUmswTFpmY3BVQ283Y0NyWk9iYnVTdFBWSXZFc2xKRGJ5WUxsNndzRF9LR3FYbV9SMUFfZ2hlakZVb1N3LVpPNlVUNzRFbVl3MkNqZnNOT2cxWEdJYWQtYWVhNGFXenQ0X0dsRlc3WnJFcVhlOU9faEwtYlR4cHZQbjZudy1EMGd3?oc=5)
+- [예탁결제원, 자카르타서 한-아세안 금융협력포럼 개최 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fTEwyVVRxaUgzT28yRVpWQjFnRW4zb2tYNnB1b1pQZjI3S3ZCa1FycGJNNnB4bWhFU25JRjBPaGlXemYzd3MwTVIwTnBONW9LMFZZVHdUcEdCUQ?oc=5)
 
 ---
 *Titan-Infra v35.0 Automated Dashboard*
