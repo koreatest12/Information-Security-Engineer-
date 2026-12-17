@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 367 days, 22:39:56
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 368 days, 5:52:14
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,12 +14,12 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 43.6% | `██████░░░░░░░░░` |
-| **RAM** | `35.3/512 GB` | 6.9% | `█░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 43.4% | `██████░░░░░░░░░` |
+| **RAM** | `36.9/512 GB` | 7.2% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
-- [신한금융, 화이트해커 손잡고 AI 해킹 막는다 - 연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pc19tQlBPNEVuRkpQM1NIemZyQi1jSWdlMTF3bmtxSDBkaGItVmE0QXFrUWJydFdtczEyb1lmZmdnZjNpbVZPVDBvYkE0ZnZyTGVNUWVJYzk3SkHSAWBBVV95cUxNb2F3bU14VXVCQmZ2THNsVUpoa1YzQUxpUUdNYktETGNkcmxNZ1ZlYVlKNWJpdkZxR00wc0Y4QzNxOXpTcTVOLWNiTFRyajZsSnJ5aW5tRVZfUlJuREV3OE0?oc=5)
-- [기업들, 데이터센터 투자 속도전…'알짜 자산'도 판다 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqTWYta3EtRlZRVGZkRUxpSC10YU1mamhVcDdHb2pyd3VTTHlrQzFocktMZEstWGhNSm5PZkU0UndCSVVfMmJjcnc3MDlISkRVd3lGZkRqd3IwQQ?oc=5)
+- [신한금융, 화이트해커 직접 키운다…보안 역량 인재에 채용 우대도 - 머니투데이](https://news.google.com/rss/articles/CBMia0FVX3lxTE1uLWVrUFduYXV2N1pjQWVJbkJWOHZmQldsajhucndUSVJ1VmF3Sk5UMzRSdm1aOF9xUnpCQjZrOFRsTmdFQjVhbDlxYTkzRUh4dVJSRk9WdDNzaXdtVEpnb183M3l1d0h0V0tr0gFwQVVfeXFMT1BZM3NTdVB1TGhuSzRtYnUwdEVQbG1zanBwZnd3cGRkV2s0cV9mUThYMDdqUFVrMkdGSzZ6enZfOTlQT0lIYWJLX09vYjJlVlhFWHVCenU4b3lUNE8xam8yblF6WmRLbG5CTGx5TXRJWQ?oc=5)
+- [[단독] 반도체 호황 꺾이나 했는데…하이닉스 사장의 반박 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3VVlIMVJFaWIxT2hEb3BlOGp5SDQ3dVpFN3RMbndmSC15cFdGU0VDZzdnNVVFQlhOYTR5U25mbEY2aUpULVJZdXhjNUxHQjg3VVJsaFUwelRYZw?oc=5)
 
 ---
 *Titan-Infra v35.0 Automated Dashboard*
