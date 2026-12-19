@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 369 days, 15:13:40
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 369 days, 18:04:24
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,8 +14,8 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 29.1% | `████░░░░░░░░░░░` |
-| **RAM** | `45.1/512 GB` | 8.8% | `█░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 57.3% | `████████░░░░░░░` |
+| **RAM** | `46.6/512 GB` | 9.1% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
 - [신한금융재단, 군부대 첫 꿈도담터 개소...돌봄 공백 메운다 - 파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE83RzdVeU0xOGNTbXpFWnI5S2dWVDBoa3NqTElTbEhnUlRBRFMwWTl1S3piQnRqSTYxTVhfc3JBVzdhWVlfbFdwV1BMckVwMWFOUXdvQnlJQTFLZw?oc=5)
