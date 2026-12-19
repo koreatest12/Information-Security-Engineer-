@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 369 days, 18:04:24
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 369 days, 23:25:09
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,12 +14,12 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 57.3% | `████████░░░░░░░` |
-| **RAM** | `46.6/512 GB` | 9.1% | `█░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 54.8% | `████████░░░░░░░` |
+| **RAM** | `47.1/512 GB` | 9.2% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
-- [신한금융재단, 군부대 첫 꿈도담터 개소...돌봄 공백 메운다 - 파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWkFVX3lxTE83RzdVeU0xOGNTbXpFWnI5S2dWVDBoa3NqTElTbEhnUlRBRFMwWTl1S3piQnRqSTYxTVhfc3JBVzdhWVlfbFdwV1BMckVwMWFOUXdvQnlJQTFLZw?oc=5)
-- ['반토막 난 삼전닉스 살까?' 개미들 노리는데…'뜻밖의 조언' - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RaGlBTzlQVUx5ZTlBSjlWdzhxVmxFd2JaZHBkNnZXLTI4QnhGelpjbmdFRG9NT3ZtbEh0SXNJSmloclZUSkJmdENlZW94TE1Dc3hKeUVPeXlPQQ?oc=5)
+- [신한금융, 화이트해커 손잡고 AI 해킹 막는다 - 연합뉴스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vYXdtTXhVdUJCZnZMc2xVSmhrVjNBTGlRR01iS0RMY2RybE1nVmVhWUo1Yml2RnFHTTBzRjhDM3E5elNxNU4tY2JMVHJqNmxKcnlpbm1FVl9SUm5ERXc4TdIBYEFVX3lxTE1vYXdtTXhVdUJCZnZMc2xVSmhrVjNBTGlRR01iS0RMY2RybE1nVmVhWUo1Yml2RnFHTTBzRjhDM3E5elNxNU4tY2JMVHJqNmxKcnlpbm1FVl9SUm5ERXc4TQ?oc=5)
+- [20년 보유한 아파트, 이제는 양도세 혜택이 없다고? [고인선의 택스인사이트] - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Uc2hWeEltWE1xV3JDNVBoQVhsUGg1TDIyVFVDWC1ucUV6Q3NndDJicGZOX0lQaloxaENKZHBGZXJJQnRhVWFUSzBZTG1kOVRURjVkTnNrX0E2QQ?oc=5)
 
 ---
 *Titan-Infra v35.0 Automated Dashboard*
