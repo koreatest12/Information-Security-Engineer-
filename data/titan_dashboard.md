@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 370 days, 12:57:05
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 370 days, 15:55:24
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,11 +14,11 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 46.6% | `██████░░░░░░░░░` |
-| **RAM** | `46.1/512 GB` | 9.0% | `█░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 50.8% | `███████░░░░░░░░` |
+| **RAM** | `47.6/512 GB` | 9.3% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
-- [신한금융, 화이트해커 손잡고 AI 해킹 막는다 - 연합뉴스](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vYXdtTXhVdUJCZnZMc2xVSmhrVjNBTGlRR01iS0RMY2RybE1nVmVhWUo1Yml2RnFHTTBzRjhDM3E5elNxNU4tY2JMVHJqNmxKcnlpbm1FVl9SUm5ERXc4TdIBYEFVX3lxTE1vYXdtTXhVdUJCZnZMc2xVSmhrVjNBTGlRR01iS0RMY2RybE1nVmVhWUo1Yml2RnFHTTBzRjhDM3E5elNxNU4tY2JMVHJqNmxKcnlpbm1FVl9SUm5ERXc4TQ?oc=5)
+- [신한금융희망재단, 군부대 첫 공동육아나눔터 개소…군인 가족 돌봄 지원 - 더퍼블릭](https://news.google.com/rss/articles/CBMia0FVX3lxTE96MDNGWEl4Y0dUeTVuM0M0VHItTE5VR0hvMUIxNl9iMzh0OWhqOXp6bTd4a0gyZzVvSXd4eGVuaklrZmMtb1ktMFRQUkdidWtNSWhUd1hrSzRrcXplZF9OQngxVlBadjVRMW5B0gFvQVVfeXFMTzJTUFkxWmJkTDdvT0pfbFZvRk02dzQtRGhXZlJqaUVobDRRaWtLaUg0eU5iRE1IWEV6aXE5REFINU1hMGxYaHd0OUx6MkJZaGQzbzdyX2FUSWpYU2U1bTFKaHdwMVRYTU05TlJ0b2hJ?oc=5)
 - [코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+] - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tTVVxeVV1cWtfeGp0aGljTklSbmROX2RLeWg4a3R1cGRGWTVIcXEySFVySDRnWC1JSklKdGQyZkhCZHZiWWJyeUJpS0pQX2JNMkg3TGQ5RUlYQQ?oc=5)
 
 ---
