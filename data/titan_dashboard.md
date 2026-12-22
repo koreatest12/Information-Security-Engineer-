@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 373 days, 11:47:39
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 373 days, 16:13:26
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,8 +14,8 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 54.8% | `████████░░░░░░░` |
-| **RAM** | `45.6/512 GB` | 8.9% | `█░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 49.2% | `███████░░░░░░░░` |
+| **RAM** | `47.1/512 GB` | 9.2% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
 - [신한투자증권, 발행어음 첫해 모험자본 2450억 공급…내년 수신 목표 2조 - 매일경제 마켓](https://news.google.com/rss/articles/CBMiUkFVX3lxTE45eDZWc0Q5b3I4ZTdDT1Q4WjNNY1d3OEM1RTBjQ0RrVktkN200OEJzcDZ4MkVacFE0RVozMWNOR0V1RDdQTUlFdjhINjhYVE1Ua0E?oc=5)
