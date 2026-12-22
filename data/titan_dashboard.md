@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 372 days, 16:00:31
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 372 days, 20:56:06
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,12 +14,12 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 46.1% | `██████░░░░░░░░░` |
-| **RAM** | `45.6/512 GB` | 8.9% | `█░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 49.0% | `███████░░░░░░░░` |
+| **RAM** | `46.6/512 GB` | 9.1% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
-- [“하루에 순이익 548억씩 냈습니다”…4대금융 20조 벌어들인 돈줄 어디 - 매일경제](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5iREJ5LXEyYkxBbmdSdmZtMG1LNEJsY1R6dXJlcF9CUDhYSHRXX0EzMHAwd3A1NFhsdGtjR09tNjE3Y0lSSVMyUWpFODRKX09JZGptUg?oc=5)
-- [매달 300명씩 떠나던 '이 도시'…조 단위 돈 몰리더니 '반전' - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YR0tpVnduT05nQl95enllcE9nQzhrZ0t3eUVPOXhwMFdEWlExeDE3Z1FDZGlWaXV5NGpBUl96TU9zUU5jaTBxOVV4aTZTZEFRTTFEMU04b205QQ?oc=5)
+- [신한證, 발행어음 1년 내실 다지기…"내년 수신 목표 2조원" - 뉴스1](https://news.google.com/rss/articles/CBMiX0FVX3lxTFByWFRkbWUyZW0xWG81dXA2dGV3eFN0T1h3ODdTWlp1V3Q5NGp4NW1wblJDWHNmekRlckJPZ2NUUUhLT0JNd1FJdDRNdnZpSE1MQ045M0hLdVJheVRaN0Jn?oc=5)
+- [[단독] HBM에 20조+α…삼성, 물량 총공세 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wdlRSYm5sWVZyV19xRHB1cV9zN1MwQW04ejhldW5SRUJOM1F1YmpSRzVrS2tDeWRpcVV4cjFjZGZ5YjV4QnVXYlM4b282U2ZRdDhGcmFwaTF1Zw?oc=5)
 
 ---
 *Titan-Infra v35.0 Automated Dashboard*
