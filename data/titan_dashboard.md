@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 373 days, 20:08:46
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 374 days, 3:18:55
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,12 +14,12 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 47.1% | `███████░░░░░░░░` |
-| **RAM** | `47.1/512 GB` | 9.2% | `█░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 37.2% | `█████░░░░░░░░░░` |
+| **RAM** | `45.6/512 GB` | 8.9% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
-- [신한투자증권, '연금투자 십계명' 공개…자산 운용 핵심 담아 - 전자신문](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Oc0l6U3IzZldDTlphRzZpRm1TMEdRRk54M090UEFSbnlUSUlrNXk3cVhVbUJPWV8wbVIzV2NxVHBQMnRfbEdEMUZtRThjQQ?oc=5)
-- [[단독] 기아, 中에 작정하고 선전포고…30년 앓던 이까지 뽑았다 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sNWRTa3NObURqS0NZMzlMTmlKaUQ4ZDYwWjhHd1Vxdl84TzRmMFZmdUJTYTRjaGczYkk2VGk4VHlWM29tU1ZUbGtFWGhmeXlRaFViS3hEWW9wUQ?oc=5)
+- [[인사] 신한은행·신한캐피탈 - 연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tY0JXSldWR1hqT1BKYkdESnpxMlYzMWVhYWpGZXN4YTFjVk92c0YwTEExc2JSY2lTdlFDcWo5TlBSckQ5YWVaNWFsb2pWU3VkY3NUZzlVU3FuZDDSAWBBVV95cUxPeTk1TkYzZjJLWVFuRnd6N2w4UDFtUmJoRzh5dXBLWlhrZy1Tc1pHWTlJcFhfRHVUOWk0MVR0XzJGbUNUckRWOWY1VzVHM3o3T0h6dDJoTXBpdGs4VmVRMWE?oc=5)
+- ["지금 주문해도 1년 걸려"…日 달려간 한국 기업들 '초비상' - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSc3BxbUZSYjlFeWg3cXlvU083c21wQXlTT0JvdzRiamRSeEZoQzFBVk43OVFWNXZFXzRURG50Y2NrcE1OMlAtSkt6MVplREhxQUZmMS12YlE4QQ?oc=5)
 
 ---
 *Titan-Infra v35.0 Automated Dashboard*
