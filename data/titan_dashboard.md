@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 375 days, 1:53:01
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 375 days, 9:12:38
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,12 +14,12 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 46.4% | `██████░░░░░░░░░` |
-| **RAM** | `46.6/512 GB` | 9.1% | `█░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 38.0% | `█████░░░░░░░░░░` |
+| **RAM** | `46.1/512 GB` | 9.0% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
 - [자본시장·보안 힘주는 신한금융, KB증권-안랩 등 외부출신 전격 기용 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JckM5X1N0akY3Vl9jZ1hHQXZwdVBVc09uZWZnRVpJSzh2Y0tHWGlaVGJGOE9ON0xiRTRQcVh5OUdmRHhTODQzM1YtUXV6eENIOEFMdlAyLU9lUQ?oc=5)
-- ["AI가 칩까지 설계"…삼전닉스 '장기계약' 흔들리나 [빈난새의 빈틈없이 마켓] - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Ia3RkRV9QU25XbTZRajcxcUl2b0FGNkRFYXg5X3Z5clFnR1pzcHc4b3lKZnBDejVWWl8taDM0RDhQVEdZQ3ljSWJfa01HNkxWMUVTUmY4R3dVdw?oc=5)
+- [지방행은 피했다…여의도에 남은 금감원 직원들 '표정관리' [금융당국 백브리핑] - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPZm8tN3psY0pEeUJpVFI5LUFWMzQ1VE1EMURVcnB1TEtwZkl3YXh4RUktOUJXSWpFQndEZ3BvRnh3MXBFS3E0U0FqVGtHWkpOWEdZTk1La2JHUQ?oc=5)
 
 ---
 *Titan-Infra v35.0 Automated Dashboard*
