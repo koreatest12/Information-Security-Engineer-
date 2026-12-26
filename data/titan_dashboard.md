@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 377 days, 10:48:41
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 377 days, 14:33:46
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,12 +14,12 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 51.3% | `███████░░░░░░░░` |
-| **RAM** | `48.6/512 GB` | 9.5% | `█░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 55.6% | `████████░░░░░░░` |
+| **RAM** | `47.6/512 GB` | 9.3% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
-- [자본시장·보안 힘주는 신한금융, KB증권-안랩 등 외부출신 전격 기용 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JckM5X1N0akY3Vl9jZ1hHQXZwdVBVc09uZWZnRVpJSzh2Y0tHWGlaVGJGOE9ON0xiRTRQcVh5OUdmRHhTODQzM1YtUXV6eENIOEFMdlAyLU9lUQ?oc=5)
-- [13년 만에 최악의 성적 낸 금…월가 "내년 4500달러 회복" - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mVC1fNVZuQ0ZPUHFIb0JKWHZJTWlBS1Y4S01id2VuRVpxcTF2enhCUHkyaUxWVHdzU04xczhQMElucktOUXFFblhwTXlSS2I4bjczZlA0RG9Cdw?oc=5)
+- [신한금융, 지주·은행 경영진 물갈이…핵심 참모진 재편 - 인베스트조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxOekE5YkkzSGdTbGI1RkFpZjdaaThHbTBwVWFnV3YxSzZiYV8wQk1Ca195NnI2cHZQa3MzWlFyUDhHWDhYbVY5aWdvelJwcEswQ0gtU0NwY1E2Mm9jQTBaTTRsSlVFSExwNDB1SEdJOW1UMjdBNXVIbVNEMTdqMzdCcEpUSQ?oc=5)
+- [[2027 경제전망] ① 한국 경제 3.4∼4.0% 성장…AI·금리가 변수 - 연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qY2NTWmR2QlpOVlkxYU9pS3FFT2ZCNm85RmVLWG1OOF9iWDBGSC1jcTJ1dUhlOFFXRGFtYTBPaUYxRFRaX1kxSlJWUGdEbmZDZ0o1RTBvZWlsYjTSAWBBVV95cUxNYVg2VFdoank1OGNLNFdUdmluelFYVGxwVXJlLVoxeGV4OEJUWllwaE1mdmRWdnQ1eXV0RmNFaVVKUGx3RVlpOXFPdzQ0MDdKR1FfWjhxbDFnZWE0dUUxSHY?oc=5)
 
 ---
 *Titan-Infra v35.0 Automated Dashboard*
