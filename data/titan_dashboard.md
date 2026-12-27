@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 377 days, 14:33:46
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 377 days, 18:01:27
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,12 +14,12 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 55.6% | `████████░░░░░░░` |
-| **RAM** | `47.6/512 GB` | 9.3% | `█░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 52.0% | `███████░░░░░░░░` |
+| **RAM** | `50.2/512 GB` | 9.8% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
 - [신한금융, 지주·은행 경영진 물갈이…핵심 참모진 재편 - 인베스트조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxOekE5YkkzSGdTbGI1RkFpZjdaaThHbTBwVWFnV3YxSzZiYV8wQk1Ca195NnI2cHZQa3MzWlFyUDhHWDhYbVY5aWdvelJwcEswQ0gtU0NwY1E2Mm9jQTBaTTRsSlVFSExwNDB1SEdJOW1UMjdBNXVIbVNEMTdqMzdCcEpUSQ?oc=5)
-- [[2027 경제전망] ① 한국 경제 3.4∼4.0% 성장…AI·금리가 변수 - 연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qY2NTWmR2QlpOVlkxYU9pS3FFT2ZCNm85RmVLWG1OOF9iWDBGSC1jcTJ1dUhlOFFXRGFtYTBPaUYxRFRaX1kxSlJWUGdEbmZDZ0o1RTBvZWlsYjTSAWBBVV95cUxNYVg2VFdoank1OGNLNFdUdmluelFYVGxwVXJlLVoxeGV4OEJUWllwaE1mdmRWdnQ1eXV0RmNFaVVKUGx3RVlpOXFPdzQ0MDdKR1FfWjhxbDFnZWE0dUUxSHY?oc=5)
+- [中, 내년 배터리·태양광 증설에 제동…K배터리 숨통 트이나 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHZDZIUzRRcTd4WTV1OHl4a3VwRFkyS21BaGV5X2pQdURiWlN6dDg2b1NGWVFxSENRbi0yREt2MTVvdjBTc05LbFpXUklJOWNvS1RrdEcteVlpZw?oc=5)
 
 ---
 *Titan-Infra v35.0 Automated Dashboard*
