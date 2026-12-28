@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 378 days, 15:19:03
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 378 days, 19:17:31
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,12 +14,12 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 47.3% | `███████░░░░░░░░` |
-| **RAM** | `46.6/512 GB` | 9.1% | `█░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 59.6% | `████████░░░░░░░` |
+| **RAM** | `50.2/512 GB` | 9.8% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
-- [신한금융, 지주·은행 경영진 물갈이…핵심 참모진 재편 - 인베스트조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxOekE5YkkzSGdTbGI1RkFpZjdaaThHbTBwVWFnV3YxSzZiYV8wQk1Ca195NnI2cHZQa3MzWlFyUDhHWDhYbVY5aWdvelJwcEswQ0gtU0NwY1E2Mm9jQTBaTTRsSlVFSExwNDB1SEdJOW1UMjdBNXVIbVNEMTdqMzdCcEpUSQ?oc=5)
-- [재건축 코앞인데 "지금 팔아요"…은마아파트 집주인 속사정 [시장톡] - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qQWFBVDJpd18xSkhUTURRRHFBZEVKVkVmMVBiRVZMaU9lTjFidl9uLU9qS2V6Q1g2cUNRNnJMcWJpaFZETG1RLS1zeXk3Y3d4UFBRbjFRR1BHUQ?oc=5)
+- [[단독] 신한은행 성과급 520%+α 역대최대…170%P 뛰었다 - 매일경제](https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtUUFnQ2tIX0VBYnAybDhCb3FIWUFkSlI5Y1Ruc2VNU0hSdDNhZUQyRk9vYzItdXBmYWdfUm5RZWd4VlV0R0JMVHc5cUhzM2NtUHpZTA?oc=5)
+- [출발증시 2부 - 한국경제TV](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTVBxQmd4dGxMaUNLZzRtNEN1WWNnT0FOOUNRS2RZdG5kbjR5T0V5bElDa0ZLT2tNZXMzVnFXcmVfVjkxdnZQUGlHOHFmQktvd3FWYmJCMmZqbnVueXhSajBaUExZS3U4VGNfT3AtaTlsZGNtTFZHRncwTlQ1QVdtN1pqSEJwQnpyU1dSNWV5QnZ1YTZSa3pQeEtxTWpZOEd6U3Bj?oc=5)
 
 ---
 *Titan-Infra v35.0 Automated Dashboard*
