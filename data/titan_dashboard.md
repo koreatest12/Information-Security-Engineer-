@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 379 days, 20:05:54
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 380 days, 4:06:04
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,12 +14,12 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 49.1% | `███████░░░░░░░░` |
-| **RAM** | `47.1/512 GB` | 9.2% | `█░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 40.2% | `██████░░░░░░░░░` |
+| **RAM** | `46.1/512 GB` | 9.0% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
-- [신한 슈퍼쏠 월간 활성 이용자 1천300만명 돌파 - 연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ub1c2blZndEZKWklTc1ZzOTFCQkZERlhfbVFFUHFxYVM3UExTVENPN05KOFBIa2p6X3NJQTNTX0YwQXhMd3dmSnVVV0FlTWt5bU5oQjFqN203azjSAWBBVV95cUxNMnNBRW5WdmxhVENrbGFuc1BBU0YzYVM5RGNFNkpCVTJQeXpldGUxMXZtN2MzUnBoeUpFRFpqUGpDb3pBbTlOZmpzQU1GVVRPTkpxTDhNd3Z3d2ozeTNrZHg?oc=5)
-- [류진 “수출 1조달러 성과에 안주 안돼…한국 경제 2050 청사진 마련” - 브릿지경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aNDQ3bTBUbUV0cUxxcTN5eThIemlyRnItZDJoOTVjOFZLM3RJS3pZcXBpQS0yNWpzQjhJOWFyNWVsYUhVbUZSSmNzTTNZUFRwU2x4c3F2emVTdw?oc=5)
+- [[인사] 신한은행·신한금융지주 - 연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0ySVRWVGlBNmNEY1BXdFBNTDgyVVZlTW5xSWhyUXNNQTJCZF90ZTRTbjQ2VTUya3FMTWN4bmdFYWw4OEFQazE2ZHpvc2hmMHk5MTdnaXVZM041Y2_SAWBBVV95cUxPZ2pnN3piSWY0M0JWclp2cF82RzZLMlN3REdXeUpQaGhfMGVBV25EUnFDT1NmSWl1NlZ0eHMtMjdiM2JRdDRFbVBrOWdqQ3VRT05ab2tHaHVYbDh0QlhqeGQ?oc=5)
+- ['파죽지세' 안랩, 시총 100위 진입 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RX3FsNEtTTGF6MzMtNGQxakVNNUlmb2J4amJnanQtbU5hY1VOWXd5REpzNTNmcWtLb0dQaGl1QVIwV0ZFWExkUV9HcWt5U3l4NW9LRHRxZEo2dw?oc=5)
 
 ---
 *Titan-Infra v35.0 Automated Dashboard*
