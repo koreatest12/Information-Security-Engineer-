@@ -1,5 +1,5 @@
 # 🏛️ Grand Ops Titan-Infra Control Center
-> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 381 days, 13:48:23
+> **Status:** 🟢 Optimal (Gen 1) | **Uptime:** 381 days, 18:08:31
 
 ### 🎮 Operations Control Center
 시스템 제어가 필요하면 아래 버튼을 클릭하여 **Run workflow**를 실행하십시오.
@@ -14,12 +14,12 @@
 ### ⚡ Hardware Metrics
 | Resource | Spec | Usage | Graph |
 |---|---|---|---|
-| **CPU** | `128 vCores` | 47.9% | `███████░░░░░░░░` |
-| **RAM** | `45.1/512 GB` | 8.8% | `█░░░░░░░░░░░░░░` |
+| **CPU** | `128 vCores` | 43.3% | `██████░░░░░░░░░` |
+| **RAM** | `45.6/512 GB` | 8.9% | `█░░░░░░░░░░░░░░` |
 
 ### 🏦 Financial Briefing
-- [자본시장 힘주는 신한, 지주사에 컨트롤타워 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBreVg0NnBzQVpNeXNvUmJWN245S2FsMTJ6YVRzSFZyRjN5SENNc3VteF8tNUl1LWNDZk1KWTlDLS16d0NKVGI1R1dQbnRfWFE1VTA1U3JDUV8wdw?oc=5)
-- [데이터처 “한국경제 사이클 2022년 9월 정점···이후 하강 추세” - 경향신문](https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yZHZkYXZ6Nk9RQWR6SG1STFAwRnktTnYtdFp0bGdCbTdLUFJZLUZDNHlxMEZZb3FINklJb2IzRUljS0FnYXNGOVUtRTV0eWxPOVZha2YzeTJBQdIBX0FVX3lxTE54RFA0LWljU0VxUWJXWkF1bVRRUzg1aXAyb3dIT3FtREF3WmxZSERoSkNIQXJxb21ma3VVb0M3VjVGeVZSUWZXeDd1SHppTUw0U0dLSW5mOE14enJ5LUYw?oc=5)
+- [신한금융, 지주·은행 최고포용금융책임자 지정 - 연합뉴스](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZYkF6QTFJdU1pUTduRXNsZEVvSVhKVjNOcWlIQmk2X1ZnOGdMUk1MZjNXUi1PUEhoNl9ES1NIWi0wODRndGVqSTFVbjdHWXlpNHdSQjNSLXduSlHSAWBBVV95cUxPcFdiQkYzRHBBdEdGeGFDUXVVaGFKVFNuWk1nSDBfcUE1aGh4ZlNvZjVOazJMT2RlZWRQWHFwWlNBNjhNYW5xREtoWml1bm5WM0gwSTJjajMtUU95eVdYSWw?oc=5)
+- ['스시자로' 열풍에…정부, 비만약 건보 추진 - 한국경제](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FLXRHSHBKTnotVG95ZTY2NzI3aEZFc1lRMktfek11WU9xNFZuRE9CZlZoRUpZSVRHOWxXdWxwRXNuTjVvcGdVWFNqeUMxakxLdzRnV3Y5aUFyUQ?oc=5)
 
 ---
 *Titan-Infra v35.0 Automated Dashboard*
